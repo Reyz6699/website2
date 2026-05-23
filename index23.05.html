@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COFFEE&ARMEN • Уютное кафе</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500&display=swap');
+    body { 
+      font-family: 'Inter', sans-serif; 
+      scroll-behavior: smooth;           /* Плавная прокрутка */
+    }
+    
+    .title-font { 
+      font-family: 'Playfair Display', serif; 
+    }
+
+    .hero-bg {
+      background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), 
+                  url('https://picsum.photos/id/1015/2000/1200') center/cover no-repeat;
+    }
+
+    /* Дополнительная плавность для якорных ссылок */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Плавный скролл при клике */
+    a[href^="#"] {
+      transition: all 0.3s ease;
+    }
+  </style>
+</head>
+<body class="bg-[#F5EDE3] text-[#4A2C1F]">
+    
+    
+  </style>
+</head>
+<body class="bg-[#F5EDE3] text-[#4A2C1F]">
+
+  <!-- Навигация -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-[#D4A017] rounded-2xl flex items-center justify-center text-white text-2xl">☕</div>
+        <h1 class="title-font text-2xl md:text-3xl tracking-tight">COFFEE&ARMEN</h1>
+      </div>
+
+      <!-- Десктоп меню -->
+      <div class="hidden md:flex gap-8 text-lg">
+        <a href="#menu" class="hover:text-[#D4A017] transition">Меню</a>
+        <a href="#about" class="hover:text-[#D4A017] transition">О нас</a>
+        <a href="#gallery" class="hover:text-[#D4A017] transition">Галерея</a>
+        <a href="#contact" class="hover:text-[#D4A017] transition">Контакты</a>
+      </div>
+
+      <a href="#reservation" class="hidden md:block bg-[#D4A017] text-white px-6 py-3 rounded-2xl font-medium hover:bg-[#b38b12] transition">
+        Забронировать
+      </a>
+
+      <!-- Гамбургер -->
+      <button id="hamburger" class="md:hidden text-3xl">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+
+    <!-- Мобильное меню -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+      <div class="flex flex-col px-6 py-6 space-y-6 text-lg">
+        <a href="#menu" class="hover:text-[#D4A017]">Меню</a>
+        <a href="#about" class="hover:text-[#D4A017]">О нас</a>
+        <a href="#gallery" class="hover:text-[#D4A017]">Галерея</a>
+        <a href="#contact" class="hover:text-[#D4A017]">Контакты</a>
+        <a href="#reservation" class="bg-[#D4A017] text-white text-center py-4 rounded-2xl font-medium">
+          Забронировать столик
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-bg h-screen flex items-center text-white">
+    <div class="max-w-4xl mx-auto text-center px-6">
+      <h2 class="title-font text-5xl md:text-7xl lg:text-8xl tracking-tighter mb-4">COFFEE & ARMEN</h2>
+      <p class="text-xl md:text-2xl lg:text-3xl mb-10">Кофе, который обнимает.<br>Атмосфера, в которую хочется вернуться.</p>
+      
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#menu" class="bg-white text-[#4A2C1F] px-10 py-5 rounded-3xl text-lg font-medium hover:scale-105 transition">
+          Смотреть меню
+        </a>
+        <a href="#reservation" class="border-2 border-white px-10 py-5 rounded-3xl text-lg font-medium hover:bg-white/10 transition">
+          Забронировать столик
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Остальной код оставил почти без изменений (только чуть улучшил адаптивность) -->
+  <section id="about" class="py-16 md:py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="title-font text-4xl md:text-5xl text-center mb-12">Добро пожаловать в COFFEE&ARMEN</h2>
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-lg md:text-xl leading-relaxed">Мы — маленькое, но очень душевное кафе...</p>
+          <ul class="mt-10 space-y-6 text-lg">
+            <li class="flex gap-4"><span class="text-[#D4A017]">✔</span> Более 15 видов кофе каждый день</li>
+            <li class="flex gap-4"><span class="text-[#D4A017]">✔</span> Домашняя выпечка и десерты</li>
+            <li class="flex gap-4"><span class="text-[#D4A017]">✔</span> Wi-Fi, розетки и тишина для работы</li>
+            <li class="flex gap-4"><span class="text-[#D4A017]">✔</span> Пет-френдли</li>
+          </ul>
+        </div>
+        <div class="rounded-3xl overflow-hidden shadow-2xl">
+          <img src="cafe-interior-modern-decoration-45037541.webp" alt="Интерьер" class="w-full">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Меню, Галерея, Контакты — можешь оставить как было, они уже хорошо адаптированы -->
+
+  <script>
+    // Мобильное меню
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    hamburger.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      
+      // Меняем иконку
+      if (!mobileMenu.classList.contains('hidden')) {
+        hamburger.innerHTML = '<i class="fas fa-times"></i>';
+      } else {
+        hamburger.innerHTML = '<i class="fas fa-bars"></i>';
+      }
+    });
+  </script>
+</body>
+</html>
+  </style>
+</head>
+<body class="bg-[#F5EDE3] text-[#4A2C1F]">
+
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-[#D4A017] rounded-2xl flex items-center justify-center text-white text-2xl">☕</div>
+        <h1 class="title-font text-3xl tracking-tight">COFFEE&ARMEN</h1>
+      </div>
+      <div class="hidden md:flex gap-8 text-lg">
+        <a href="#menu" class="hover:text-[#D4A017] transition">Меню</a>
+        <a href="#about" class="hover:text-[#D4A017] transition">О нас</a>
+        <a href="#gallery" class="hover:text-[#D4A017] transition">Галерея</a>
+        <a href="#contact" class="hover:text-[#D4A017] transition">Контакты</a>
+      </div>
+      <a href="#reservation" class="bg-[#D4A017] text-white px-6 py-3 rounded-2xl font-medium hover:bg-[#b38b12] transition">Забронировать</a>
+    </div>
+  </nav>
+
+  <section class="hero-bg h-screen flex items-center text-white">
+    <div class="max-w-4xl mx-auto text-center px-6">
+      <h2 class="title-font text-7xl md:text-8xl tracking-tighter mb-4">COFFEE &amp; ARMEN</h2>
+      <p class="text-2xl md:text-3xl mb-10">Кофе, который обнимает. Атмосфера, в которую хочется вернуться.</p>
+      <div class="flex flex-col md:flex-row gap-6 justify-center">
+        <a href="#menu" class="bg-white text-[#4A2C1F] px-10 py-5 rounded-3xl text-xl font-medium hover:scale-105 transition">Смотреть меню</a>
+        <a href="#reservation" class="border-2 border-white px-10 py-5 rounded-3xl text-xl font-medium hover:bg-white/10 transition">Забронировать столик</a>
+      </div>
+      <div class="mt-20 text-sm flex justify-center gap-8">
+        <div>☕ Открыто с 8:00</div>
+        <div>📍 Кушва, ул. Луначарского 73</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="title-font text-5xl text-center mb-12">Добро пожаловать в &COFFEEARMEN</h2>
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-xl leading-relaxed">Мы — маленькое, но очень душевное кафе, где каждый глоток кофе — это маленькое объятие. Специализируемся на specialty-кофе, свежей выпечке и тёплой атмосфере. Приходите одни или с друзьями — здесь всегда рады.</p>
+          <ul class="mt-10 space-y-6 text-lg">
+            <li class="flex gap-4"><span class="text-[#D4A017]">✔</span> Более 15 видов кофе каждый день</li>
+            <li class="flex gap-4"><span class="text-[#D4A017]">✔</span> Домашняя выпечка и десерты</li>
+            <li class="flex gap-4"><span class="text-[#D4A017]">✔</span> Wi-Fi, розетки и тишина для работы</li>
+            <li class="flex gap-4"><span class="text-[#D4A017]">✔</span> Пет-френдли (ваши хвосты тоже в гостях!)</li>
+          </ul>
+        </div>
+        <div class="rounded-3xl overflow-hidden shadow-2xl">
+          <img src="cafe-interior-modern-decoration-45037541.webp" alt="Интерьер" class="w-full">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="py-20 bg-[#F5EDE3]">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="title-font text-5xl text-center mb-12">Наше меню</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-3xl p-8 shadow-xl">
+          <h3 class="text-2xl font-medium mb-6 border-b pb-3">Кофе</h3>
+          <ul class="space-y-4">
+            <li class="flex justify-between"><span>Эспрессо</span><span class="font-medium">280 ₽</span></li>
+            <li class="flex justify-between"><span>Капучино</span><span class="font-medium">390 ₽</span></li>
+            <li class="flex justify-between"><span>Флэт уайт</span><span class="font-medium">420 ₽</span></li>
+            <li class="flex justify-between"><span>Раф с лавандой</span><span class="font-medium">460 ₽</span></li>
+            <li class="flex justify-between"><span>Холодный бру</span><span class="font-medium">410 ₽</span></li>
+          </ul>
+        </div>
+        <div class="bg-white rounded-3xl p-8 shadow-xl">
+          <h3 class="text-2xl font-medium mb-6 border-b pb-3">Напитки</h3>
+          <ul class="space-y-4">
+            <li class="flex justify-between"><span>Матча латте</span><span class="font-medium">420 ₽</span></li>
+            <li class="flex justify-between"><span>Облепиховый чай</span><span class="font-medium">320 ₽</span></li>
+            <li class="flex justify-between"><span>Какао с маршмеллоу</span><span class="font-medium">390 ₽</span></li>
+            <li class="flex justify-between"><span>Горячий шоколад</span><span class="font-medium">410 ₽</span></li>
+            <li class="flex justify-between"><span>Облепиховый чай с имбирём</span><span class="font-medium">340 ₽</span></li>
+          </ul>
+        </div>
+        <div class="bg-white rounded-3xl p-8 shadow-xl">
+          <h3 class="text-2xl font-medium mb-6 border-b pb-3">Десерты &amp; еда</h3>
+          <ul class="space-y-4">
+            <li class="flex justify-between"><span>Круассан миндальный</span><span class="font-medium">290 ₽</span></li>
+            <li class="flex justify-between"><span>Чизкейк Нью-Йорк</span><span class="font-medium">450 ₽</span></li>
+            <li class="flex justify-between"><span>Банановый хлеб</span><span class="font-medium">260 ₽</span></li>
+            <li class="flex justify-between"><span>Авокадо-тост</span><span class="font-medium">420 ₽</span></li>
+            <li class="flex justify-between"><span>Тирамису</span><span class="font-medium">490 ₽</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="title-font text-5xl text-center mb-12">Внутри COFFEE&ARMEN</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <img src="La_Barba_Coffee_-_Salt_and_seek.webp" class="rounded-3xl shadow-md hover:scale-105 transition">
+        <img src="cups-coffee-latte-art-tulip-pattern-wooden-table-copy-space-two-cups-coffee-latte-art-tulip-pattern-127498312.webp" class="rounded-3xl shadow-md hover:scale-105 transition">
+        <img src="warm-cup-coffee-beautiful-latte-art-being-made-as-fresh-milk-poured-cozy-cafe-setting-wooden-counter-370497973.webp" class="rounded-3xl shadow-md hover:scale-105 transition">
+        <img src="beautiful-latte-art-coffee-wooden-table-two-cups-latte-art-coffee-wooden-table-slice-cake-background-371736058.webp" class="rounded-3xl shadow-md hover:scale-105 transition">
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-20 bg-[#4A2C1F] text-white">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12">
+      <div>
+        <h2 class="title-font text-5xl mb-8">Ждём тебя</h2>
+        <p class="text-xl mb-8">Кушва, ул. Луначарского 73<br></p>
+        <p class="text-2xl mb-4">☎️ +7 (999) 666-52-67</p>
+        <p class="text-2xl">🕒 Ежедневно 08:00 – 22:00</p>
+      </div>
+      <div id="reservation" class="bg-white/10 backdrop-blur-md rounded-3xl p-10">
+        <h3 class="text-3xl mb-6">Забронировать столик</h3>
+        <form class="space-y-6">
+          <input type="text" placeholder="Имя" class="w-full bg-white/20 rounded-2xl px-6 py-4 text-white placeholder:text-white/70">
+          <div class="grid grid-cols-2 gap-6">
+            <input type="date" class="w-full bg-white/20 rounded-2xl px-6 py-4 text-white">
+            <input type="time" class="w-full bg-white/20 rounded-2xl px-6 py-4 text-white">
+          </div>
+          <button type="button" onclick="alert('Бронирование отправлено! Мы перезвоним вам ❤️')" 
+                  class="w-full bg-[#D4A017] text-[#4A2C1F] py-6 rounded-3xl text-xl font-medium">Забронировать</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-[#3A2218] text-white/80 py-10 text-center">
+    <p>© 2026 COFFEE&amp;ARMEN</p>
+  </footer>
+
+</body>
+</html>
